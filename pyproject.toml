@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diamond-api"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["pandas", "numpy", "scikit-learn", "joblib", "fastapi", "uvicorn[standard]", "pydantic>=2"]
+
+[project.optional-dependencies]
+dev = ["pytest", "httpx", "requests"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

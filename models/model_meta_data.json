@@ -1,0 +1,50 @@
+{
+  "model": "HistGradientBoostingRegressor",
+  "sklearn_version": "1.10.0",
+  "trained_at": "2026-12-17T20:45:38.514230",
+  "features": [
+    "carat",
+    "cut",
+    "color",
+    "clarity",
+    "depth",
+    "table",
+    "x",
+    "y",
+    "z"
+  ],
+  "metrics": [
+    "Pipeline",
+    280.9388,
+    516.8761
+  ],
+  "trsined_with": "43035 rows",
+  "allowed_cat_values": {
+    "cut": [
+      "Fair",
+      "Good",
+      "VeryGood",
+      "Premium",
+      "Ideal"
+    ],
+    "color": [
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "clarity": [
+      "I1",
+      "SI2",
+      "SI1",
+      "VS2",
+      "VS1",
+      "VVS2",
+      "VVS1",
+      "IF"
+    ]
+  }
+}

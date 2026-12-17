@@ -1,0 +1,1 @@
+"""Consistent JSON error responses."""
