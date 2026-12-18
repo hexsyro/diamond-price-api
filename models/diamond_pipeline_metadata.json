@@ -1,7 +1,7 @@
 {
-  "model": "HistGradientBoostingRegressor",
+  "model_version": "HistGradientBoostingRegressor_v1",
   "sklearn_version": "1.10.0",
-  "trained_at": "2026-12-17T20:45:38.514230",
+  "trained_at": "2026-12-19T00:53:21.121127",
   "features": [
     "carat",
     "cut",
@@ -15,8 +15,8 @@
   ],
   "metrics": [
     "Pipeline",
-    280.9388,
-    516.8761
+    281.3665,
+    516.3171
   ],
   "trsined_with": "43035 rows",
   "allowed_cat_values": {

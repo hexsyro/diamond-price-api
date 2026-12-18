@@ -59,11 +59,11 @@ def predict(X_train, X_test, y_train, y_test, pipe):
     return results
 
 def export(pipe,results, x_train):
-    model_path='models/model.joblib'
-    meta_path='models/model_meta_data.json'
+    model_path='models/diamond_pipeline.joblib'
+    meta_path='models/diamond_pipeline_metadata.json'
     
     model_card = {
-        'model': type(pipe.named_steps['model']).__name__,
+        'model_version': f"{type(pipe.named_steps['model']).__name__}_v1",
         'sklearn_version': sklearn.__version__,
         'trained_at' : datetime.now().isoformat(),
         'features': list(pipe.feature_names_in_),
@@ -88,6 +88,7 @@ def train():
 
     X_train, X_test, y_train, y_test = split(df)
     print('Dataset successfully splitted into train and test sets...')
+    X_test.to_csv('data/processed/x_test.csv')
 
     pipe=buid_pipe()
     print('Built pipeline successfully...')

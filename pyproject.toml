@@ -13,3 +13,6 @@ dev = ["pytest", "httpx", "requests"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.fastapi]
+entrypoint = "src.diamond_api.main:app"
